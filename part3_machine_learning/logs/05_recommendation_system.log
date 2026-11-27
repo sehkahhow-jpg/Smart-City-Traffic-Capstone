@@ -1,0 +1,16 @@
+2026-11-27 18:43:43 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 18:43:43 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 18:43:43 | INFO     | recommendation_engine | Computed typical weather conditions for 5 weather groups
+2026-11-27 18:43:44 | INFO     | recommendation_engine | Built historical profile: 360 day type / weather / hour combinations
+2026-11-27 18:43:56 | INFO     | recommendation_engine | Loaded traffic model from MLflow registry: models:/traffic-volume-model@production
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=weekday, weather=Clear, window=06-12 -> best 10:00, avoid 07:00
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=weekday, weather=Clear, window=06-12 -> best 10:00, avoid 07:00
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=weekday, weather=Rain, window=06-12 -> best 10:00, avoid 07:00
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=weekend, weather=Cloudy, window=08-20 -> best 08:00, avoid 12:00
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=holiday, weather=Clear, window=06-18 -> best 06:00, avoid 14:00
+2026-11-27 18:43:59 | INFO     | recommendation_engine | Recommendation: day_type=weekday, weather=Snow, window=14-20 -> best 20:00, avoid 16:00
+2026-11-27 18:44:01 | INFO     | recommendation_demo | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t5_recommendations.png
+2026-11-27 18:44:01 | ERROR    | recommendation_demo | Rejected request ('monday', 'Clear', 6, 9): day_type must be one of ['weekday', 'weekend', 'holiday'], got 'monday'
+2026-11-27 18:44:01 | ERROR    | recommendation_demo | Rejected request ('weekday', 'Sunny', 6, 9): weather must be one of ['Clear', 'Cloudy', 'Rain', 'Snow', 'Low visibility'], got 'Sunny'
+2026-11-27 18:44:01 | ERROR    | recommendation_demo | Rejected request ('weekday', 'Clear', 12, 6): hours must satisfy 0 <= earliest <= latest <= 23, got 12 and 6
+2026-11-27 18:44:01 | INFO     | recommendation_demo | Saved recommendation examples to C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\models\task5_recommendation_examples.csv

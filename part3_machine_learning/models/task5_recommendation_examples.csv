@@ -1,0 +1,6 @@
+day type,weather,window,best hour,predicted,historical,avoid hour,predicted (avoid),% less traffic
+weekday,Clear,06:00-12:00,10:00,4460,4504,07:00,6081,27
+weekday,Rain,06:00-12:00,10:00,4593,4438,07:00,6430,29
+weekend,Cloudy,08:00-20:00,08:00,2255,2377,12:00,4178,46
+holiday,Clear,06:00-18:00,06:00,1001,3356,14:00,3810,74
+weekday,Snow,14:00-20:00,20:00,2718,2617,16:00,5919,54
