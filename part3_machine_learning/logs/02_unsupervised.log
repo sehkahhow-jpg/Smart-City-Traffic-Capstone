@@ -1,0 +1,18 @@
+2026-11-27 16:30:05 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 16:30:05 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 16:30:05 | INFO     | unsupervised | Prepared clustering data: 40575 rows, 5 features (standardised)
+2026-11-27 16:30:09 | INFO     | unsupervised | K-means k=2: inertia=141358, silhouette=0.303
+2026-11-27 16:30:10 | INFO     | unsupervised | K-means k=3: inertia=112725, silhouette=0.332
+2026-11-27 16:30:11 | INFO     | unsupervised | K-means k=4: inertia=95294, silhouette=0.343
+2026-11-27 16:30:11 | INFO     | unsupervised | K-means k=5: inertia=82474, silhouette=0.325
+2026-11-27 16:30:12 | INFO     | unsupervised | K-means k=6: inertia=67954, silhouette=0.350
+2026-11-27 16:30:13 | INFO     | unsupervised | K-means k=7: inertia=58697, silhouette=0.363
+2026-11-27 16:30:13 | INFO     | unsupervised | K-means k=8: inertia=52599, silhouette=0.373
+2026-11-27 16:30:14 | INFO     | unsupervised | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t2_choose_k.png
+2026-11-27 16:30:14 | INFO     | unsupervised | Fitted final K-means model with k=6
+2026-11-27 16:30:15 | INFO     | unsupervised | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t2_kmeans_clusters.png
+2026-11-27 16:30:16 | INFO     | unsupervised | Built transaction table: 40575 hours x 17 items
+2026-11-27 16:30:16 | INFO     | unsupervised | Apriori found 232 frequent itemsets and 568 rules with lift >= 1.2
+2026-11-27 16:30:16 | INFO     | unsupervised | Kept 89 rules that predict a congestion level
+2026-11-27 16:30:16 | INFO     | unsupervised | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t2_association_rules.png
+2026-11-27 16:30:17 | INFO     | unsupervised | Saved rules and cluster profile to C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\models
