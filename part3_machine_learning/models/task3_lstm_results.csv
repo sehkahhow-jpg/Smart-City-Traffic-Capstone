@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2
+LSTM (24-hour sequence),196.698,289.28,0.979
+Gradient Boosting (Task 1),237.254,371.822,0.965
+Naive: previous hour,595.309,832.816,0.823
+Naive: same hour yesterday,556.911,1017.493,0.736

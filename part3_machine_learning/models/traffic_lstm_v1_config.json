@@ -1,0 +1,19 @@
+{
+  "seq_len": 24,
+  "features": [
+    "traffic_prev_scaled",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "is_holiday",
+    "temp_scaled",
+    "is_rain",
+    "is_snow",
+    "is_low_visibility",
+    "is_severe_weather"
+  ],
+  "max_volume": 7260.0,
+  "best_epoch": 39
+}
