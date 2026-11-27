@@ -1,0 +1,35 @@
+2026-11-27 13:31:03 | INFO     | __main__ | Pipeline started (debug mode: False)
+2026-11-27 13:31:03 | INFO     | pipeline | Loaded raw data from Metro_Interstate_Traffic_Volume.csv: 48204 rows, 9 columns
+2026-11-27 13:31:03 | INFO     | pipeline | Schema validation passed: all 9 expected columns are present
+2026-11-27 13:31:03 | INFO     | pipeline | Checked weather_main: no inconsistent values found
+2026-11-27 13:31:03 | WARNING  | pipeline | Standardised weather_description: 1730 rows modified (inconsistent capitals, e.g. 'Sky is Clear' -> 'sky is clear')
+2026-11-27 13:31:04 | WARNING  | pipeline | Standardised holiday: 48143 rows modified (placeholder text 'None' replaced with missing value)
+2026-11-27 13:31:04 | INFO     | pipeline | Parsed date_time: range 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-11-27 13:31:04 | WARNING  | pipeline | Dropped 17 exact duplicate rows
+2026-11-27 13:31:06 | WARNING  | pipeline | Dropped 7612 rows that repeated an existing hour (hours with several weather rows); weather types kept in 'weather_all'
+2026-11-27 13:31:06 | WARNING  | pipeline | Flagged 10 rows with temp = 0 K as invalid (impossible sensor reading)
+2026-11-27 13:31:06 | WARNING  | pipeline | Flagged 1 rows with rain_1h > 9000 mm as invalid (not physically plausible)
+2026-11-27 13:31:06 | INFO     | pipeline | Range check passed for snow_1h: no invalid values
+2026-11-27 13:31:06 | INFO     | pipeline | Range check passed for clouds_all: no invalid values
+2026-11-27 13:31:06 | INFO     | pipeline | Range check passed for traffic_volume: no invalid values
+2026-11-27 13:31:06 | WARNING  | pipeline | Imputed 10 missing temp values using the median of the same month
+2026-11-27 13:31:06 | WARNING  | pipeline | Imputed 1 missing rain_1h values using the median of the same month
+2026-11-27 13:31:06 | INFO     | pipeline | Saved cleaned data to C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\output\traffic_clean.csv: 40575 rows, 10 columns
+2026-11-27 13:31:06 | INFO     | feature_engineering | Feature engineering started: dataset shape 40575 rows x 10 columns
+2026-11-27 13:31:06 | INFO     | feature_engineering | Added time features; holiday flag extended to whole day: 1203 holiday hours (was 53)
+2026-11-27 13:31:06 | INFO     | feature_engineering | Added cyclical encodings: hour_sin, hour_cos, dow_sin, dow_cos
+2026-11-27 13:31:06 | INFO     | feature_engineering | One-hot encoded weather_main into 11 columns
+2026-11-27 13:31:06 | INFO     | feature_engineering | Added weather indicators: is_rain=6250, is_snow=2795, is_severe_weather=3797, is_low_visibility=6737 hours
+2026-11-27 13:31:06 | INFO     | feature_engineering | Added min-max scaled columns: ['temp_scaled', 'rain_scaled', 'snow_scaled', 'clouds_scaled']
+2026-11-27 13:31:06 | INFO     | feature_engineering | Added congestion_category: Low=10144, Medium=10144, High=10145, Severe=10142
+2026-11-27 13:31:06 | INFO     | feature_engineering | Feature engineering finished: dataset shape 40575 rows x 42 columns
+2026-11-27 13:31:07 | INFO     | feature_engineering | Saved feature dataset to C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\output\traffic_features.csv
+2026-11-27 13:31:07 | INFO     | visualizations | Creating visualisations in C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\figures
+2026-11-27 13:31:07 | INFO     | visualizations | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\figures\fig1_hourly_weekday_weekend.png
+2026-11-27 13:31:08 | INFO     | visualizations | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\figures\fig2_congestion_by_hour.png
+2026-11-27 13:31:08 | INFO     | visualizations | Weather chart: 2 weather types with fewer than 100 hours not shown: ['Smoke', 'Squall']
+2026-11-27 13:31:08 | INFO     | visualizations | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\figures\fig3_traffic_by_weather.png
+2026-11-27 13:31:08 | INFO     | visualizations | Monthly trend: 11 months have no or very little data and are shown as gaps
+2026-11-27 13:31:08 | INFO     | visualizations | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\figures\fig4_monthly_trend.png
+2026-11-27 13:31:08 | INFO     | visualizations | All 4 figures created
+2026-11-27 13:31:08 | INFO     | __main__ | Pipeline finished successfully
