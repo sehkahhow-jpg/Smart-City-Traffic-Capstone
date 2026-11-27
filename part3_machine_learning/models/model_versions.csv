@@ -1,0 +1,5 @@
+version,run,algorithm,MAE,R2,alias
+1,linear_regression_baseline,LinearRegression,802.4,0.73,baseline
+2,gradient_boosting_default,HistGradientBoostingRegressor,235.141,0.965,
+3,gradient_boosting_tuned_a,HistGradientBoostingRegressor,234.915,0.965,production
+4,gradient_boosting_tuned_b,HistGradientBoostingRegressor,236.024,0.965,

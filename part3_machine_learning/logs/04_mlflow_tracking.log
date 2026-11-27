@@ -1,0 +1,19 @@
+2026-11-27 18:24:16 | WARNING  | mlflow_tracking | Reset MLflow tracking store: old runs and model versions removed
+2026-11-27 18:24:26 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 18:24:26 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 18:24:26 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-27 18:24:26 | INFO     | mlflow_tracking | Tracking URI: sqlite:///C:/Users/Kah How/Documents/GitHub/Smart-City-Traffic-Capstone/part3_machine_learning/mlflow/mlflow.db
+2026-11-27 18:24:26 | INFO     | mlflow_tracking | Using MLflow experiment 'traffic_volume_forecasting'
+2026-11-27 18:24:41 | INFO     | mlflow_tracking | Logged run linear_regression_baseline: MAE=802.4, R2=0.730 (registered)
+2026-11-27 18:24:43 | INFO     | mlflow_tracking | Logged run random_forest: MAE=241.6, R2=0.963
+2026-11-27 18:24:54 | INFO     | mlflow_tracking | Logged run gradient_boosting_default: MAE=235.1, R2=0.965 (registered)
+2026-11-27 18:25:04 | INFO     | mlflow_tracking | Logged run gradient_boosting_tuned_a: MAE=234.9, R2=0.965 (registered)
+2026-11-27 18:25:14 | INFO     | mlflow_tracking | Logged run gradient_boosting_tuned_b: MAE=236.0, R2=0.965 (registered)
+2026-11-27 18:25:15 | INFO     | mlflow_tracking | Logged LSTM run: MAE=196.7, R2=0.979
+2026-11-27 18:25:15 | INFO     | mlflow_tracking | Using MLflow experiment 'proxy_risk_classification'
+2026-11-27 18:25:23 | INFO     | mlflow_tracking | Logged run logistic_regression_baseline: F1=0.836, ROC AUC=0.991
+2026-11-27 18:25:31 | INFO     | mlflow_tracking | Logged run random_forest: F1=0.958, ROC AUC=0.999
+2026-11-27 18:25:32 | INFO     | mlflow_tracking | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t4_mlflow_runs.png
+2026-11-27 18:25:32 | INFO     | mlflow_tracking | Set alias 'production' -> version 3 and 'baseline' -> version 1
+2026-11-27 18:25:32 | INFO     | mlflow_tracking | Saved model version table: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\models\model_versions.csv
+2026-11-27 18:25:33 | INFO     | mlflow_tracking | Loaded models:/traffic-volume-model@production and predicted 3 sample hours
