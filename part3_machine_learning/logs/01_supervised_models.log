@@ -1,0 +1,13 @@
+2026-11-27 14:52:10 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 14:52:11 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 14:52:11 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-27 14:52:12 | INFO     | supervised_models | Trained classifier Logistic Regression: F1=0.836, ROC AUC=0.991
+2026-11-27 14:52:14 | INFO     | supervised_models | Trained classifier Random Forest: F1=0.958, ROC AUC=0.999
+2026-11-27 14:52:15 | INFO     | supervised_models | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t1_classification_results.png
+2026-11-27 14:52:15 | INFO     | supervised_models | Trained regressor Linear Regression: MAE=802.4, R2=0.730
+2026-11-27 14:52:18 | INFO     | supervised_models | Trained regressor Random Forest: MAE=241.6, R2=0.963
+2026-11-27 14:52:22 | INFO     | supervised_models | Trained regressor Gradient Boosting: MAE=235.1, R2=0.965
+2026-11-27 14:52:23 | INFO     | supervised_models | Saved figure: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\figures\t1_regression_results.png
+2026-11-27 14:52:24 | INFO     | supervised_models | Saved model risk_classifier_rf_v1.joblib (2.5 MB)
+2026-11-27 14:52:24 | INFO     | supervised_models | Saved model traffic_regressor_gb_v1.joblib (0.2 MB)
+2026-11-27 14:52:24 | INFO     | supervised_models | Saved results table: C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\models\task1_model_results.csv
