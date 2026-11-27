@@ -1,0 +1,134 @@
+[
+  {
+    "request": "GET /health",
+    "body": null,
+    "status": 200,
+    "response": {
+      "status": "ok",
+      "traffic_model": "models:/traffic-volume-model@production",
+      "risk_model": "risk_classifier_rf_v1.joblib",
+      "features": 28
+    }
+  },
+  {
+    "request": "POST /predict",
+    "body": {
+      "date_time": "2026-12-01 08:00",
+      "weather": "Rain",
+      "temp_c": 2
+    },
+    "status": 200,
+    "response": {
+      "date_time": "2026-12-01 08:00",
+      "day": "Tuesday",
+      "weather": "Rain",
+      "predicted_traffic_volume": 5576,
+      "congestion_level": "Severe",
+      "proxy_risk_probability": 0.062,
+      "proxy_high_risk": false,
+      "proxy_rule_check": false,
+      "model_version": "models:/traffic-volume-model@production",
+      "note": "Risk is a documented proxy (High/Severe congestion with severe or low-visibility weather), not a prediction of real accidents."
+    }
+  },
+  {
+    "request": "POST /predict",
+    "body": {
+      "date_time": "2026-12-01 16:00",
+      "weather": "Snow",
+      "temp_c": -8
+    },
+    "status": 200,
+    "response": {
+      "date_time": "2026-12-01 16:00",
+      "day": "Tuesday",
+      "weather": "Snow",
+      "predicted_traffic_volume": 5735,
+      "congestion_level": "Severe",
+      "proxy_risk_probability": 0.992,
+      "proxy_high_risk": true,
+      "proxy_rule_check": true,
+      "model_version": "models:/traffic-volume-model@production",
+      "note": "Risk is a documented proxy (High/Severe congestion with severe or low-visibility weather), not a prediction of real accidents."
+    }
+  },
+  {
+    "request": "POST /predict",
+    "body": {
+      "date_time": "2026-12-06 03:00",
+      "weather": "Clear"
+    },
+    "status": 200,
+    "response": {
+      "date_time": "2026-12-06 03:00",
+      "day": "Sunday",
+      "weather": "Clear",
+      "predicted_traffic_volume": 264,
+      "congestion_level": "Low",
+      "proxy_risk_probability": 0.0,
+      "proxy_high_risk": false,
+      "proxy_rule_check": false,
+      "model_version": "models:/traffic-volume-model@production",
+      "note": "Risk is a documented proxy (High/Severe congestion with severe or low-visibility weather), not a prediction of real accidents."
+    }
+  },
+  {
+    "request": "POST /recommend",
+    "body": {
+      "day_type": "weekday",
+      "weather": "Clear",
+      "earliest": 6,
+      "latest": 12
+    },
+    "status": 200,
+    "response": {
+      "day_type": "weekday",
+      "weather": "Clear",
+      "earliest": 6,
+      "latest": 12,
+      "best_hour": 10,
+      "second_hour": 11,
+      "avoid_hour": 7,
+      "best_predicted": 4460,
+      "avoid_predicted": 6081,
+      "best_historical": 4504,
+      "saving_pct": 27,
+      "text": "For a weekday journey in clear weather, consider travelling between 10:00 and 11:00, when traffic is typically lower (about 4,460 vehicles per hour predicted; historically 4,504, with Severe congestion in 5% of these hours). Avoid 07:00-08:00 if you can: it is the busiest hour in your window (about 6,081 vehicles per hour, Severe in 96% of these hours), and the recommended time has about 27% less traffic. Second choice: 11:00-12:00."
+    }
+  },
+  {
+    "request": "POST /predict",
+    "body": {
+      "date_time": "01/12/2026 8am",
+      "weather": "Rain"
+    },
+    "status": 400,
+    "response": {
+      "detail": "date_time must use the format YYYY-MM-DD HH:MM, for example 2026-12-01 08:00"
+    }
+  },
+  {
+    "request": "POST /predict",
+    "body": {
+      "date_time": "2026-12-01 08:00",
+      "weather": "Sunny"
+    },
+    "status": 422,
+    "response": {
+      "detail": [
+        {
+          "type": "literal_error",
+          "loc": [
+            "body",
+            "weather"
+          ],
+          "msg": "Input should be 'Clear', 'Cloudy', 'Rain', 'Snow' or 'Low visibility'",
+          "input": "Sunny",
+          "ctx": {
+            "expected": "'Clear', 'Cloudy', 'Rain', 'Snow' or 'Low visibility'"
+          }
+        }
+      ]
+    }
+  }
+]

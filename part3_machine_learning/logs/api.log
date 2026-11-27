@@ -1,0 +1,14 @@
+2026-11-27 18:56:48 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 18:56:48 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 18:56:48 | INFO     | recommendation_engine | Computed typical weather conditions for 5 weather groups
+2026-11-27 18:56:49 | INFO     | recommendation_engine | Built historical profile: 360 day type / weather / hour combinations
+2026-11-27 18:56:58 | INFO     | recommendation_engine | Loaded traffic model from MLflow registry: models:/traffic-volume-model@production
+2026-11-27 18:56:58 | INFO     | traffic_api | API ready: traffic model models:/traffic-volume-model@production, risk model risk_classifier_rf_v1.joblib
+2026-11-27 18:57:41 | INFO     | traffic_api | POST /predict 2026-12-01 08:00 Rain -> 5576 vehicles (Severe), risk 0.06
+2026-11-27 18:59:03 | INFO     | traffic_api | GET /health
+2026-11-27 18:59:03 | INFO     | traffic_api | POST /predict 2026-12-01 08:00 Rain -> 5576 vehicles (Severe), risk 0.06
+2026-11-27 18:59:03 | INFO     | traffic_api | POST /predict 2026-12-01 16:00 Snow -> 5735 vehicles (Severe), risk 0.99
+2026-11-27 18:59:03 | INFO     | traffic_api | POST /predict 2026-12-06 03:00 Clear -> 264 vehicles (Low), risk 0.00
+2026-11-27 18:59:03 | INFO     | recommendation_engine | Recommendation: day_type=weekday, weather=Clear, window=06-12 -> best 10:00, avoid 07:00
+2026-11-27 18:59:03 | INFO     | traffic_api | POST /recommend weekday Clear 06-12 -> best 10:00
+2026-11-27 18:59:03 | ERROR    | traffic_api | POST /predict rejected: invalid date_time '01/12/2026 8am'

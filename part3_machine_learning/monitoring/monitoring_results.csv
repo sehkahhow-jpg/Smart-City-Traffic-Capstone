@@ -1,0 +1,14 @@
+check,type,value,threshold,status
+Feature drift: temp_scaled,feature drift,0.036,0.2,PASS
+Feature drift: clouds_scaled,feature drift,0.399,0.2,ALERT
+Feature drift: traffic_volume,feature drift,0.011,0.2,PASS
+Feature drift: weather_main mix,feature drift,0.076,0.2,PASS
+Error drift: 2018-01,prediction error drift,318.907,281.898,ALERT
+Error drift: 2018-02,prediction error drift,266.48,281.898,PASS
+Error drift: 2018-03,prediction error drift,232.829,281.898,PASS
+Error drift: 2018-04,prediction error drift,300.639,281.898,ALERT
+Error drift: 2018-05,prediction error drift,188.3,281.898,PASS
+Error drift: 2018-06,prediction error drift,174.786,281.898,PASS
+Error drift: 2018-07,prediction error drift,228.809,281.898,PASS
+Error drift: 2018-08,prediction error drift,187.395,281.898,PASS
+Error drift: 2018-09,prediction error drift,201.865,281.898,PASS

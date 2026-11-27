@@ -1,0 +1,27 @@
+2026-11-27 19:20:47 | INFO     | deployment_monitoring | Loaded 7 saved API responses from C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\deployment\sample_responses.json
+2026-11-27 19:20:47 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 19:20:47 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 19:20:47 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-27 19:20:58 | INFO     | monitor | Monitoring model: models:/traffic-volume-model@production
+2026-11-27 19:20:58 | INFO     | monitor | Feature drift checked for 4 columns (reference: 18108 training hours from months [1, 2, 3, 4, 5, 6, 7, 8, 9])
+2026-11-27 19:21:02 | INFO     | monitor | Error drift: baseline MAE (2017 test) = 234.9, alert threshold = 281.9
+2026-11-27 19:21:02 | WARNING  | monitor | ALERT - Feature drift: clouds_scaled: value 0.399 exceeds threshold 0.200 (requires investigation)
+2026-11-27 19:21:02 | WARNING  | monitor | ALERT - Error drift: 2018-01: value 318.907 exceeds threshold 281.898 (requires investigation)
+2026-11-27 19:21:02 | WARNING  | monitor | ALERT - Error drift: 2018-04: value 300.639 exceeds threshold 281.898 (requires investigation)
+2026-11-27 19:21:02 | WARNING  | monitor | Overall monitoring status for 2018 live data: ALERT (3 of 13 checks need investigation)
+2026-11-27 19:21:03 | INFO     | monitor | Saved monitoring results, dashboard and HTML report to C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part3_machine_learning\monitoring
+2026-11-27 19:21:03 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 19:21:03 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 19:21:03 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-27 19:21:03 | WARNING  | deployment_monitoring | Simulated sensor fault: temperature +10 °C on 2204 hours from July 2018
+2026-11-27 19:21:04 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-27 19:21:04 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-27 19:21:04 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-27 19:21:04 | INFO     | monitor | Monitoring model: models:/traffic-volume-model@production
+2026-11-27 19:21:04 | INFO     | monitor | Feature drift checked for 4 columns (reference: 18108 training hours from months [1, 2, 3, 4, 5, 6, 7, 8, 9])
+2026-11-27 19:21:04 | INFO     | monitor | Error drift: baseline MAE (2017 test) = 234.9, alert threshold = 281.9
+2026-11-27 19:21:04 | WARNING  | monitor | ALERT - Feature drift: temp_scaled: value 0.481 exceeds threshold 0.200 (requires investigation)
+2026-11-27 19:21:04 | WARNING  | monitor | ALERT - Feature drift: clouds_scaled: value 0.399 exceeds threshold 0.200 (requires investigation)
+2026-11-27 19:21:04 | WARNING  | monitor | ALERT - Error drift: 2018-01: value 318.907 exceeds threshold 281.898 (requires investigation)
+2026-11-27 19:21:04 | WARNING  | monitor | ALERT - Error drift: 2018-04: value 300.639 exceeds threshold 281.898 (requires investigation)
+2026-11-27 19:21:04 | WARNING  | monitor | Overall monitoring status for 2018 data with simulated sensor fault: ALERT (4 of 13 checks need investigation)

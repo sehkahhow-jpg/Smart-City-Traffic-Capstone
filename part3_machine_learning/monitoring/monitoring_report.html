@@ -1,0 +1,67 @@
+<html><head><meta charset='utf-8'><title>Traffic model monitoring report</title>
+<style>body{font-family:Arial;margin:30px;color:#222} table{border-collapse:collapse;margin-bottom:20px}
+td,th{border:1px solid #ccc;padding:6px 10px;text-align:left} th{background:#f0f0f0}
+.banner{padding:14px;color:white;font-size:20px;font-weight:bold;background:#e5484d}</style>
+</head><body><h1>I-94 traffic model: monitoring report</h1>
+<div class='banner'>Overall status: ALERT &mdash; 3 of 13 checks
+require investigation</div>
+<p>Data monitored: 2018 live data. Model: traffic-volume-model@production.
+Baseline MAE (2017 test year): 234.9. Rules: PSI &ge; 0.2 or monthly MAE &gt;
+1.2 &times; baseline = ALERT.</p>
+<h2>Checks</h2><table><tr><th>Check</th><th>Type</th><th>Value</th><th>Threshold</th><th>Status</th></tr><tr><td>Feature drift: temp_scaled</td><td>feature drift</td><td>0.036</td><td>0.200</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Feature drift: clouds_scaled</td><td>feature drift</td><td>0.399</td><td>0.200</td><td style='background:#e5484d;color:white;font-weight:bold'>ALERT</td></tr><tr><td>Feature drift: traffic_volume</td><td>feature drift</td><td>0.011</td><td>0.200</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Feature drift: weather_main mix</td><td>feature drift</td><td>0.076</td><td>0.200</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-01</td><td>prediction error drift</td><td>318.907</td><td>281.898</td><td style='background:#e5484d;color:white;font-weight:bold'>ALERT</td></tr><tr><td>Error drift: 2018-02</td><td>prediction error drift</td><td>266.480</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-03</td><td>prediction error drift</td><td>232.829</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-04</td><td>prediction error drift</td><td>300.639</td><td>281.898</td><td style='background:#e5484d;color:white;font-weight:bold'>ALERT</td></tr><tr><td>Error drift: 2018-05</td><td>prediction error drift</td><td>188.300</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-06</td><td>prediction error drift</td><td>174.786</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-07</td><td>prediction error drift</td><td>228.809</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-08</td><td>prediction error drift</td><td>187.395</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr><tr><td>Error drift: 2018-09</td><td>prediction error drift</td><td>201.865</td><td>281.898</td><td style='background:#00b894;color:white;font-weight:bold'>PASS</td></tr></table>
+<h2>Days with the largest errors</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>MAE</th>
+      <th>actual_avg</th>
+      <th>predicted_avg</th>
+      <th>weather</th>
+    </tr>
+    <tr>
+      <th>date_time</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2018-04-14</th>
+      <td>1760.0</td>
+      <td>1144.0</td>
+      <td>2904.0</td>
+      <td>Snow</td>
+    </tr>
+    <tr>
+      <th>2018-01-22</th>
+      <td>1311.0</td>
+      <td>2126.0</td>
+      <td>3358.0</td>
+      <td>Snow</td>
+    </tr>
+    <tr>
+      <th>2018-03-05</th>
+      <td>1117.0</td>
+      <td>2373.0</td>
+      <td>3421.0</td>
+      <td>Snow</td>
+    </tr>
+    <tr>
+      <th>2018-04-15</th>
+      <td>905.0</td>
+      <td>1238.0</td>
+      <td>2089.0</td>
+      <td>Snow</td>
+    </tr>
+    <tr>
+      <th>2018-01-01</th>
+      <td>781.0</td>
+      <td>1749.0</td>
+      <td>2295.0</td>
+      <td>Clear</td>
+    </tr>
+  </tbody>
+</table>
+<img src='monitoring_dashboard.png' width='1000'></body></html>
