@@ -1,17 +1,11 @@
-2026-11-26 18:58:32 | INFO     | __main__ | App started
-2026-11-26 18:58:32 | INFO     | traffic_queries | Loaded processed data from /home/claude/smart-city-traffic-capstone/part2_python/output/traffic_features.csv: 40575 rows, 42 columns
-2026-11-26 18:58:32 | ERROR    | __main__ | Invalid date/time input: '2017-13-45 08:00' (expected format YYYY-MM-DD HH:MM)
-2026-11-26 18:58:32 | INFO     | __main__ | Command invoked: query (date_time=2017-06-15 08:00:00)
-2026-11-26 18:58:32 | INFO     | __main__ | Command invoked: busiest (day_type=weekday)
-2026-11-26 18:58:32 | INFO     | __main__ | Command invoked: compare (no arguments)
-2026-11-26 18:58:32 | INFO     | __main__ | Command invoked: recommend (day_type=weekday, start_hour=6, end_hour=12)
-2026-11-26 18:58:32 | INFO     | __main__ | Command invoked: weather (weather=Clouds)
-2026-11-26 18:58:32 | ERROR    | __main__ | Invalid menu option: '9' (expected 0 to 5)
-2026-11-26 18:58:32 | INFO     | __main__ | App closed by user
-2026-11-27 13:31:37 | INFO     | __main__ | App started
-2026-11-27 13:31:37 | INFO     | traffic_queries | Loaded processed data from C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\output\traffic_features.csv: 40575 rows, 42 columns
-2026-11-27 13:31:59 | ERROR    | __main__ | Invalid date/time input: '' (expected format YYYY-MM-DD HH:MM)
-2026-11-27 13:32:12 | INFO     | __main__ | Command invoked: query (date_time=2017-06-15 08:00:00)
-2026-11-27 13:32:22 | INFO     | __main__ | Command invoked: busiest (day_type=weekday)
-2026-11-27 13:32:41 | INFO     | __main__ | Command invoked: recommend (day_type=weekend, start_hour=7, end_hour=8)
-2026-11-27 13:32:51 | INFO     | __main__ | Command invoked: weather (weather=Clear)
+2026-11-30 17:29:28 | INFO     | __main__ | App started
+2026-11-30 17:29:28 | INFO     | traffic_queries | Loaded processed data from C:\Users\Kah How\Documents\GitHub\Smart-City-Traffic-Capstone\part2_python\output\traffic_features.csv: 40575 rows, 42 columns
+2026-11-30 17:29:36 | INFO     | __main__ | Command invoked: query (date_time=2020-06-15 08:00:00)
+2026-11-30 17:29:49 | ERROR    | __main__ | Invalid date/time input: '2017-15-15 25:00' (expected format YYYY-MM-DD HH:MM)
+2026-11-30 17:29:59 | INFO     | __main__ | Command invoked: query (date_time=2018-06-15 09:00:00)
+2026-11-30 17:30:03 | INFO     | __main__ | Command invoked: busiest (day_type=weekday)
+2026-11-30 17:30:05 | INFO     | __main__ | Command invoked: compare (no arguments)
+2026-11-30 17:30:07 | ERROR    | __main__ | Invalid menu option: 'weekday' (expected 0 to 5)
+2026-11-30 17:30:18 | INFO     | __main__ | Command invoked: recommend (day_type=weekday, start_hour=6, end_hour=12)
+2026-11-30 17:30:27 | INFO     | __main__ | Command invoked: weather (weather=Fog)
+2026-11-30 17:30:29 | INFO     | __main__ | App closed by user
