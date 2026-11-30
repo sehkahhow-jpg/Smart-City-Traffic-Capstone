@@ -1,0 +1,8 @@
+weather,high-risk hours (2017),recall,missed hours
+Mist,318,0.987,4
+Snow,238,0.992,2
+Rain,136,0.985,2
+Haze,111,0.973,3
+Thunderstorm,66,0.985,1
+Drizzle,56,0.893,6
+Fog,29,1.0,0

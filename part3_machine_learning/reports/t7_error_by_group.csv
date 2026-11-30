@@ -1,0 +1,22 @@
+group,group type,hours,avg traffic,MAE,bias,MAE %
+Holiday,day type,264,2710.0,467.6,-107.6,17.3
+Weekday,day type,5936,3668.0,206.5,-45.5,5.6
+Weekend,day type,2513,2758.0,277.6,-155.6,10.1
+Night 00-05,time of day,2175,860.0,98.0,-47.2,11.4
+AM peak 06-09,time of day,1446,4550.0,331.8,-37.4,7.3
+Midday 10-14,time of day,1820,4695.0,231.6,-52.6,4.9
+PM peak 15-18,time of day,1453,5267.0,298.5,-126.8,5.7
+Evening 19-23,time of day,1819,2624.0,274.1,-139.0,10.4
+Autumn,season,2176,3433.0,248.4,-138.2,7.2
+Spring,season,2195,3444.0,200.3,-39.7,5.8
+Summer,season,2201,3421.0,222.9,-85.8,6.5
+Winter,season,2141,3204.0,269.1,-52.9,8.4
+Clear,weather,3030,3018.0,226.3,-62.1,7.5
+Clouds,weather,3013,3886.0,245.8,-119.5,6.3
+Drizzle,weather,205,3176.0,237.7,-141.8,7.5
+Fog,weather,55,3582.0,199.9,-137.9,5.6
+Haze,weather,173,3729.0,338.5,-133.3,9.1
+Mist,weather,751,2915.0,199.7,-71.5,6.9
+Rain,weather,841,3404.0,204.6,-16.7,6.0
+Snow,weather,480,3201.0,302.2,-13.3,9.4
+Thunderstorm,weather,165,2952.0,213.3,-46.4,7.2

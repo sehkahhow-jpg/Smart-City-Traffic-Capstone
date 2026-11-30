@@ -1,0 +1,32 @@
+2026-11-30 16:03:34 | INFO     | common | Loaded feature data: 40575 rows, 42 columns
+2026-11-30 16:03:34 | INFO     | common | Created proxy label high_risk: 3769 of 40575 hours (9.3%) are high risk
+2026-11-30 16:03:34 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), live 6533 rows (2018)
+2026-11-30 16:04:04 | INFO     | monitor | Monitoring model: models:/traffic-volume-model@production
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Largest gap in the data: 2014-08-08 01:00:00 to 2015-06-11 20:00:00 (307 days with no records)
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Low coverage in 2014: only 51.4% of hours recorded
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Low coverage in 2015: only 41.0% of hours recorded
+2026-11-30 16:04:04 | INFO     | bias_fairness | Training data has 35 holiday days (772 hours, 3.0% of training hours)
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Small training sample for Squall: 1 hours
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Small training sample for Smoke: 13 hours
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Small training sample for Fog: 115 hours
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Small training sample for Thunderstorm: 147 hours
+2026-11-30 16:04:04 | WARNING  | bias_fairness | Small training sample for Drizzle: 240 hours
+2026-11-30 16:04:05 | WARNING  | bias_fairness | Proxy label can never flag 5912 congested hours in Clear weather
+2026-11-30 16:04:05 | WARNING  | bias_fairness | 148 congested hours had thunderstorm or snow reported (not as main weather) but are labelled low risk
+2026-11-30 16:04:06 | INFO     | bias_fairness | Classifier recall on labelled high-risk hours (2017): 0.981 overall
+2026-11-30 16:04:13 | INFO     | bias_fairness | Overall 2017 MAE 234.9 vehicles per hour (7.0% of average traffic)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: day type = Holiday has MAE 468 (17.3% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: day type = Weekend has MAE 278 (10.1% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: time of day = Night 00-05 has MAE 98 (11.4% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: time of day = Evening 19-23 has MAE 274 (10.4% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: season = Winter has MAE 269 (8.4% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: weather = Haze has MAE 338 (9.1% of traffic vs 7.0% overall)
+2026-11-30 16:04:13 | WARNING  | bias_fairness | Uneven error: weather = Snow has MAE 302 (9.4% of traffic vs 7.0% overall)
+2026-11-30 16:04:14 | INFO     | bias_fairness | Saved figure: t7_error_by_group.png
+2026-11-30 16:04:14 | INFO     | bias_fairness | Of the 10 worst 2018 days, 7 are mainly Snow and 2 are holidays
+2026-11-30 16:04:14 | INFO     | bias_fairness | Timed Linear Regression: 0.0 s training, 0.0 MB
+2026-11-30 16:04:17 | INFO     | bias_fairness | Timed Random Forest: 2.0 s training, 191.5 MB
+2026-11-30 16:04:17 | INFO     | bias_fairness | Timed Gradient Boosting: 0.5 s training, 0.4 MB
+2026-11-30 16:04:17 | INFO     | bias_fairness | LSTM training time read from the saved outputs of notebook 03
+2026-11-30 16:04:17 | WARNING  | bias_fairness | Random Forest file is 192 MB, larger than GitHub's 100 MB limit for a single file
+2026-11-30 16:04:18 | INFO     | bias_fairness | Saved Task 7 evidence tables to reports
